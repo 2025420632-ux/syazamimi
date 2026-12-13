@@ -216,7 +216,7 @@ export const experience = [
     "type": "Professional",
     "title": "Retail Staff",
     "organization": "Watsons Personal Care Stores",
-    "dates": "Dates to be confirmed",
+    "dates": "2025",
     "description": "Assisted customers with product enquiries, handled cashier operations and payments, restocked merchandise, maintained displays, and supported daily store operations.",
     "year": null,
     "responsibilities": [
@@ -230,7 +230,7 @@ export const experience = [
     "id": "icons",
     "title": "Head of Academic & Career Executive Committee",
     "organization": "Information Content Society (iCONS)",
-    "dates": "Dates to be confirmed",
+    "dates": "2025-2026",
     "description": "Supported academic and career programme planning, committee coordination, event preparation, and implementation.",
     "type": "Leadership & programmes",
     "year": null,
@@ -535,7 +535,7 @@ export const projects = [
     "description": "A housing system with tenant, owner, and administrator access.",
     "technologies": [],
     "role": "Academic project contributor",
-    "timeline": "[Project dates to be added.]",
+    "timeline": "[April - July.]",
     "contributions": [
       "A system with tenant, owner, and administrator access."
     ],
@@ -604,7 +604,7 @@ export const projects = [
     "process": "Created, organised, and managed website content in WordPress, using Hostinger for hosting and publication.",
     "number": "05",
     "role": "Academic project contributor",
-    "timeline": "[Project dates to be added.]",
+    "timeline": "[June - July]",
     "overview": "A personal portfolio presenting academic projects, skills, and professional information.",
     "outcome": "[Verified outcomes and learnings to be added.]",
     "image": import.meta.env.BASE_URL + "images/personal-portfolio.jpg",
@@ -624,7 +624,7 @@ export const projects = [
   {
     "title": "To-DOlist",
     "id": "to-do-list",
-    "category": "In development",
+    "category": "Website Development",
     "description": "A task management application being developed with FlutterFlow and Firebase Cloud Firestore.",
     "technologies": [
       "FlutterFlow",
@@ -633,15 +633,15 @@ export const projects = [
     "process": "Developing task creation, editing, deletion, and management, while learning authentication, database operations, interface development, testing, and deployment.",
     "number": "06",
     "role": "Academic project contributor",
-    "timeline": "[Project dates to be added.]",
+    "timeline": "[Oktober- November]",
     "overview": "A task management application being developed with FlutterFlow and Firebase Cloud Firestore.",
     "outcome": "In development. Individual features should not be treated as completed functionality.",
     "image": import.meta.env.BASE_URL + "images/project-placeholder.svg",
-    "liveUrl": "",
-    "sourceUrl": "",
+    "liveUrl": "https://indi-pxmoji.flutterflow.app",
+    "sourceUrl": "https://indi-pxmoji.flutterflow.app",
     "note": "In development. Individual features should not be treated as completed functionality.",
     "group": "Web & applications",
-    "stage": "In development",
+    "stage": "Portfolio work",
     "contributions": [
       "Developing an interactive task management application using FlutterFlow.",
       "Implementing features for adding, editing, deleting, and managing daily tasks.",
@@ -649,34 +649,6 @@ export const projects = [
       "Learning user authentication, database operations, interface development, testing, and deployment."
     ],
     "context": "Web & applications"
-  },
-  {
-    "title": "Climate Change Interactive Courseware",
-    "id": "climate-change-courseware",
-    "category": "In development",
-    "description": "Interactive educational courseware focused on climate change and the UN Sustainable Development Goals 2030.",
-    "technologies": [
-      "Canva",
-      "Canva Code"
-    ],
-    "process": "Developing digital learning materials, interactive quizzes, games, and a web-based learning interface with multimedia elements.",
-    "number": "07",
-    "role": "Academic project contributor",
-    "timeline": "[Project dates to be added.]",
-    "overview": "Interactive educational courseware focused on climate change and the UN Sustainable Development Goals 2030.",
-    "outcome": "In development.",
-    "image": import.meta.env.BASE_URL + "images/project-placeholder.svg",
-    "liveUrl": "",
-    "sourceUrl": "",
-    "note": "In development.",
-    "group": "Content & learning",
-    "stage": "In development",
-    "contributions": [
-      "Developing interactive educational courseware focused on climate change and the UN Sustainable Development Goals 2030.",
-      "Designing accessible digital learning materials and incorporating interactive quizzes and games.",
-      "Using Canva to create a web-based learning interface with multimedia and interactive elements."
-    ],
-    "context": "Content & learning"
   },
   {
     "id": "e-book-publishing",
