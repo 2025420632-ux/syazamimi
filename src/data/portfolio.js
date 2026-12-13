@@ -451,8 +451,8 @@ export const profile = {
     }
   ],
   "resumeImages": [
-    import.meta.env.BASE_URL + "resume/page-1.jpg",
-    import.meta.env.BASE_URL + "resume/page-2.jpg"
+    import.meta.env.BASE_URL + "images/resume/page-1.jpg",
+    import.meta.env.BASE_URL + "images/resume/page-2.jpg"
   ]
 };
 export const projects = [
