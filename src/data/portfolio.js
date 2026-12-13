@@ -430,7 +430,7 @@ export const profile = {
       "url": "https://www.linkedin.com/in/syaza-shamimi-339b592b5/"
     }
   ],
-  "aboutPortrait": import.meta.env.BASE_URL + "images/restored/Black-Minimalist-Family-Portrait-Photo-Book-2.png",
+  "aboutPortrait": import.meta.env.BASE_URL + "images/restored/Black-Minimalist-Family-Portrait-Photo-Book-2.jpg",
   "personalStory": "As the eldest in my family, I’ve learned the importance of responsibility, patience, and supporting those around me. I enjoy learning new things, embracing challenges, and growing through every experience.",
   "motto": {
     "title": "Now or Never",
