@@ -197,29 +197,29 @@ export const education = [
 ];
 export const experience = [
   {
-    "id": "unicam",
-    "type": "Internship",
-    "title": "Student Affairs Department Intern",
-    "organization": "University College of Aviation Malaysia (UniCAM)",
-    "dates": "July – September 2024",
-    "description": "Maintained student records, organised documents, and supported administrative duties. Assisted with spreadsheet filing and data tagging, website content updates, and departmental operations.",
-    "year": "2024",
-    "responsibilities": [
-      "Assisted in maintaining student records, organising documents, and performing administrative duties.",
+    id: "unicam",
+    type: "Professional Experience",
+    title: "Student Affairs Department Intern",
+    organization: "University College of Aviation Malaysia (UniCAM)",
+    dates: "July – September 2024",
+    year: "2024",
+    description: "Maintained student records, organised documents, and supported administrative duties. Assisted with spreadsheet filing and data tagging, website content updates, and departmental operations.",
+    responsibilities: [
+      "Maintained student records, organised documents, and performed administrative duties.",
       "Supported filing, data tagging, and information organisation using spreadsheets.",
       "Assisted with website content updates and information maintenance.",
       "Supported departmental operations and project-related administrative tasks."
     ]
   },
   {
-    "id": "watsons",
-    "type": "Professional",
-    "title": "Retail Staff",
-    "organization": "Watsons Personal Care Stores",
-    "dates": "2025",
-    "description": "Assisted customers with product enquiries, handled cashier operations and payments, restocked merchandise, maintained displays, and supported daily store operations.",
-    "year": null,
-    "responsibilities": [
+    id: "watsons",
+    type: "Professional Experience",
+    title: "Retail Staff",
+    organization: "Watsons Personal Care Stores",
+    dates: "2025",
+    year: "2025",
+    description: "Assisted customers with product enquiries, handled cashier operations and payments, restocked merchandise, maintained displays, and supported daily store operations.",
+    responsibilities: [
       "Assisted customers with product enquiries and provided general product information.",
       "Handled cashier operations and processed customer payments.",
       "Restocked merchandise and maintained product displays.",
@@ -227,185 +227,185 @@ export const experience = [
     ]
   },
   {
-    "id": "icons",
-    "title": "Head of Academic & Career Executive Committee",
-    "organization": "Information Content Society (iCONS)",
-    "dates": "2025-2026",
-    "description": "Supported academic and career programme planning, committee coordination, event preparation, and implementation.",
-    "type": "Leadership & programmes",
-    "year": null,
-    "responsibilities": [
-      "Involved in planning and coordinating academic and career-related programmes for students.",
+    id: "icons",
+    type: "Co-curricular Experience",
+    title: "Head of Academic & Career Executive Committee",
+    organization: "Information Content Society (iCONS)",
+    dates: "2025–2026",
+    year: "2025",
+    description: "Supported academic and career programme planning, committee coordination, event preparation, and implementation.",
+    responsibilities: [
+      "Planned and coordinated academic and career-related programmes for students.",
       "Supported programme preparation, committee coordination, and event implementation.",
       "Collaborated with committee members to organise student development activities."
     ]
   },
   {
-    "id": "power-bi",
-    "title": "Emcee",
-    "organization": "Power BI Ignites",
-    "dates": "2026",
-    "description": "Facilitated the programme, engaged participants, refined the emcee script, and guided participants experiencing difficulties using Microsoft Power BI.",
-    "type": "Leadership & programmes",
-    "year": "2026",
-    "responsibilities": [
-      "Served as the programme emcee, facilitating the event and engaging with participants.",
+    id: "power-bi",
+    type: "Co-curricular Experience",
+    title: "Emcee",
+    organization: "Power BI Ignites",
+    dates: "2026",
+    year: "2026",
+    description: "Facilitated the programme, engaged participants, refined the emcee script, and guided participants experiencing difficulties using Microsoft Power BI.",
+    responsibilities: [
+      "Served as programme emcee and engaged with participants.",
       "Assisted in preparing and refining the emcee script.",
-      "Provided guidance to participants who experienced difficulties using Microsoft Power BI."
+      "Guided participants who experienced difficulties using Microsoft Power BI."
     ]
   },
   {
-    "id": "kickxstart",
-    "title": "Informal Emcee & Facilitator",
-    "organization": "KickXStart",
-    "dates": "2026",
-    "description": "Hosted informal programme segments and supported preparation, activity facilitation, participant engagement, and crowd coordination.",
-    "type": "Leadership & programmes",
-    "image": import.meta.env.BASE_URL + "images/restored/kickk.jpg",
-    "year": "2026",
-    "responsibilities": [
+    id: "kickxstart",
+    type: "Co-curricular Experience",
+    title: "Informal Emcee & Facilitator",
+    organization: "KickXStart",
+    dates: "2026",
+    year: "2026",
+    image: import.meta.env.BASE_URL + "images/restored/kickk.jpg",
+    description: "Hosted informal programme segments and supported preparation, activity facilitation, participant engagement, and crowd coordination.",
+    responsibilities: [
       "Hosted informal programme segments and interacted with participants.",
       "Assisted with programme preparation, activity coordination, and facilitation.",
-      "Managed participant engagement and crowd coordination."
+      "Supported participant engagement and crowd coordination."
     ]
   },
   {
-    "id": "iconscape",
-    "title": "Project Leader",
-    "organization": "iCONScape: Breakout Challenge",
-    "dates": "2026",
-    "description": "Led planning and execution of an interactive escape room programme. Coordinated challenge stations, committee responsibilities, logistics, communication, and documentation.",
-    "type": "Leadership & programmes",
-    "image": import.meta.env.BASE_URL + "images/restored/Untitled-design-1.jpg",
-    "year": "2026",
-    "responsibilities": [
-      "Led planning and execution of an interactive escape room programme involving multiple challenge stations.",
+    id: "iconscape",
+    type: "Co-curricular Experience",
+    title: "Project Leader",
+    organization: "iCONScape: Breakout Challenge",
+    dates: "2026",
+    year: "2026",
+    image: import.meta.env.BASE_URL + "images/restored/Untitled-design-1.jpg",
+    description: "Led the planning and delivery of an interactive escape room programme. Coordinated challenge stations, committee responsibilities, logistics, communication, and documentation.",
+    responsibilities: [
+      "Led planning and delivery of an interactive escape room programme with multiple challenge stations.",
       "Coordinated committee responsibilities, activity preparation, and programme logistics.",
       "Oversaw event arrangements, communication, and documentation."
     ]
   },
   {
-    "id": "walk-art",
-    "title": "Programme Committee / Pitcher",
-    "organization": "Walk With Art",
-    "dates": "2026",
-    "description": "Presented programme ideas and concepts and assisted with organising and decorating the programme board.",
-    "type": "Leadership & programmes",
-    "image": import.meta.env.BASE_URL + "images/restored/wwa-1.jpg",
-    "year": "2026",
-    "responsibilities": [
+    id: "walk-art",
+    type: "Co-curricular Experience",
+    title: "Programme Committee Member & Pitcher",
+    organization: "Walk With Art",
+    dates: "2026",
+    year: "2026",
+    image: import.meta.env.BASE_URL + "images/restored/wwa-1.jpg",
+    description: "Presented programme ideas and assisted with organising and decorating the programme board.",
+    responsibilities: [
       "Presented programme ideas and concepts.",
       "Assisted in organising and decorating the programme board."
     ]
   },
   {
-    "id": "entrepreneurship",
-    "title": "Programme Committee",
-    "organization": "Talk Keusahawanan: Cabaran vs Peluang",
-    "dates": "2026",
-    "description": "Supported programme documentation, administrative preparation, event coordination, and communication.",
-    "type": "Leadership & programmes",
-    "image": import.meta.env.BASE_URL + "images/restored/talk.jpg",
-    "year": "2026",
-    "responsibilities": [
+    id: "entrepreneurship",
+    type: "Co-curricular Experience",
+    title: "Programme Committee Member",
+    organization: "Talk Keusahawanan: Cabaran vs Peluang",
+    dates: "2026",
+    year: "2026",
+    image: import.meta.env.BASE_URL + "images/restored/talk.jpg",
+    description: "Supported programme documentation, administrative preparation, event coordination, and communication.",
+    responsibilities: [
       "Assisted with programme documentation and administrative preparation.",
       "Supported event coordination and communication."
     ]
   },
   {
-    "id": "forensics",
-    "title": "Programme Committee",
-    "organization": "Digital Forensics and Intellectual Property (IP)",
-    "dates": "2026",
-    "description": "Assisted with programme documentation, the final report, coordination, and communication.",
-    "type": "Leadership & programmes",
-    "image": import.meta.env.BASE_URL + "images/restored/digitll.jpg",
-    "year": "2026",
-    "responsibilities": [
+    id: "forensics",
+    type: "Co-curricular Experience",
+    title: "Programme Committee Member",
+    organization: "Digital Forensics and Intellectual Property (IP)",
+    dates: "2026",
+    year: "2026",
+    image: import.meta.env.BASE_URL + "images/restored/digitll.jpg",
+    description: "Assisted with programme documentation, the final report, coordination, and communication.",
+    responsibilities: [
       "Assisted in preparing programme documentation and the final report.",
       "Supported coordination and communication."
     ]
   },
   {
-    "id": "ai-books",
-    "title": "Programme Committee",
-    "organization": "Bengkel Buku Kanak-Kanak AI",
-    "dates": "2026",
-    "description": "Supported programme preparation, coordination, documentation, and administrative tasks.",
-    "type": "Leadership & programmes",
-    "image": import.meta.env.BASE_URL + "images/restored/bukuuu-1.jpg",
-    "year": "2026",
-    "responsibilities": [
+    id: "ai-books",
+    type: "Co-curricular Experience",
+    title: "Programme Committee Member",
+    organization: "Bengkel Buku Kanak-Kanak AI",
+    dates: "2026",
+    year: "2026",
+    image: import.meta.env.BASE_URL + "images/restored/bukuuu-1.jpg",
+    description: "Supported programme preparation, coordination, documentation, and administrative tasks.",
+    responsibilities: [
       "Participated in programme preparation and coordination.",
       "Assisted with documentation and administrative tasks."
     ]
   },
   {
-    "id": "literacy",
-    "title": "Assistant Secretary — Final Year Project",
-    "organization": "Karnival Literasi Maklumat dan Ekspo Kerjaya",
-    "dates": "2025 — year awaiting confirmation",
-    "description": "Assisted with the final programme report, documentation, administrative coordination, and communication.",
-    "type": "Leadership & programmes",
-    "image": import.meta.env.BASE_URL + "images/restored/inkspire-1.jpg",
-    "year": null,
-    "responsibilities": [
+    id: "literacy",
+    type: "Co-curricular Experience",
+    title: "Assistant Secretary — Final Year Project",
+    organization: "Karnival Literasi Maklumat dan Ekspo Kerjaya",
+    dates: "2025",
+    year: "2025",
+    image: import.meta.env.BASE_URL + "images/restored/inkspire-1.jpg",
+    description: "Assisted with the final programme report, documentation, administrative coordination, and communication.",
+    responsibilities: [
       "Assisted in preparing the final programme report and documentation.",
       "Supported administrative coordination and communication."
     ]
   },
   {
-    "id": "healing",
-    "title": "Project Leader",
-    "organization": "Sembang Healing: Tentang Kesedaran Kesihatan Mental — Peer Counselling Club, UiTM Rembau",
-    "dates": "2023",
-    "description": "Led programme planning and coordination, arranged involvement of an invited clinical psychologist, and coordinated committee responsibilities and event preparation.",
-    "type": "Leadership & programmes",
-    "image": import.meta.env.BASE_URL + "images/restored/sembangheal.jpg",
-    "year": "2023",
-    "responsibilities": [
+    id: "healing",
+    type: "Co-curricular Experience",
+    title: "Project Leader",
+    organization: "Sembang Healing: Tentang Kesedaran Kesihatan Mental — Peer Counselling Club, UiTM Rembau",
+    dates: "2023",
+    year: "2023",
+    image: import.meta.env.BASE_URL + "images/restored/sembangheal.jpg",
+    description: "Led programme planning and coordination, arranged the involvement of an invited clinical psychologist, and coordinated committee responsibilities and event preparation.",
+    responsibilities: [
       "Led planning and coordination of a mental health awareness programme.",
       "Coordinated arrangements involving an invited clinical psychologist.",
       "Managed committee responsibilities and supported event preparation."
     ]
   },
   {
-    "id": "kl-lets-go",
-    "title": "Secretary",
-    "organization": "KL LET'S GO",
-    "type": "Leadership & programmes",
-    "description": "Assiting with project planning, content creation and overall documentation.",
-    "image": import.meta.env.BASE_URL + "images/restored/kl-1.jpg",
-    "dates": "2025",
-    "year": "2025",
-    "responsibilities": [
-      "Assiting with project planning, content creation and overall documentation."
+    id: "kl-lets-go",
+    type: "Co-curricular Experience",
+    title: "Secretary",
+    organization: "KL LET'S GO",
+    dates: "2025",
+    year: "2025",
+    image: import.meta.env.BASE_URL + "images/restored/kl-1.jpg",
+    description: "Assisted with project planning, content creation, and documentation.",
+    responsibilities: [
+      "Assisted with project planning, content creation, and documentation."
     ]
   },
   {
-    "id": "inter-office-sport",
-    "title": "Organiser",
-    "organization": "INTER-OFFICE SPORT",
-    "type": "Leadership & programmes",
-    "description": "Assisted in organizing carrom matches during my internship, including managing equipment, match workflows, facilities, gameplay arrangements, and referee coordination.",
-    "image": import.meta.env.BASE_URL + "images/restored/office-1.jpg",
-    "dates": "2024",
-    "year": "2024",
-    "responsibilities": [
-      "Assisted in organizing carrom matches during my internship, including managing equipment, match workflows, facilities, gameplay arrangements, and referee coordination."
+    id: "inter-office-sport",
+    type: "Co-curricular Experience",
+    title: "Organiser",
+    organization: "INTER-OFFICE SPORT",
+    dates: "2024",
+    year: "2024",
+    image: import.meta.env.BASE_URL + "images/restored/office-1.jpg",
+    description: "Assisted in organising carrom matches during the internship, including equipment, facilities, match arrangements, and referee coordination.",
+    responsibilities: [
+      "Helped organise carrom matches, manage equipment and facilities, arrange gameplay, and coordinate referees."
     ]
   },
   {
-    "id": "2608",
-    "title": "Committee Member",
-    "organization": "LEVEL UP",
-    "type": "Leadership & programmes",
-    "description": "Planning for activity during the program and tentative program.",
-    "image": import.meta.env.BASE_URL + "images/restored/level-1.jpg",
-    "dates": "2025",
-    "year": "2025",
-    "responsibilities": [
-      "Planning for activity during the program and tentative program."
+    id: "2608",
+    type: "Co-curricular Experience",
+    title: "Committee Member",
+    organization: "LEVEL UP",
+    dates: "2025",
+    year: "2025",
+    image: import.meta.env.BASE_URL + "images/restored/level-1.jpg",
+    description: "Contributed to activity planning and programme preparation.",
+    responsibilities: [
+      "Helped plan programme activities and prepare the event schedule."
     ]
   }
 ];
