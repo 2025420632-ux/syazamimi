@@ -14,14 +14,114 @@ function Chips({ values, selected, onChange, label, counts }) { return <div clas
 export function ExperienceSection() {
   const [selected, setSelected] = useState('All years');
   const yearOf = item => item.year || 'To confirm';
-  const years = [...new Set(experience.map(yearOf))].sort((a, b) => a === 'To confirm' ? 1 : b === 'To confirm' ? -1 : b.localeCompare(a));
+  const years = [...new Set(experience.map(yearOf))].sort((a, b) =>
+    a === 'To confirm' ? 1 : b === 'To confirm' ? -1 : b.localeCompare(a)
+  );
+
+  const categories = [
+    { key: 'Professional Experience', title: 'Professional Experience' },
+    { key: 'Co-curricular Experience', title: 'Co-curricular Experience' }
+  ];
+
   const visibleYears = selected === 'All years' ? years : [selected];
-  return <section id="experience" className="about-section-block" aria-labelledby="experience-heading">
-    <div className="explore-heading"><p className="eyebrow"><span/>LEARNING THROUGH DOING</p><h2 id="experience-heading">Experience, year by year.</h2><p>Professional work, student leadership, and the moments in between.</p></div>
-    <Chips values={['All years', ...years]} selected={selected} onChange={setSelected} label="Filter experience by year"/>
-    <p className="sr-only" aria-live="polite">{selected === 'All years' ? experience.length : experience.filter(e => yearOf(e) === selected).length} experiences shown</p>
-    <div className="year-groups">{visibleYears.map(year => <section className="year-group" key={year} aria-label={year + ' experience'}><div className="year-marker"><span>{year}</span><small>{experience.filter(e => yearOf(e) === year).length} experiences</small></div><div className="year-entries">{experience.filter(e => yearOf(e) === year).map(item => <details className="experience-entry" key={item.id}><summary><div><span className="entry-type">{item.type}</span><h3>{item.organization}</h3><p>{item.title}</p><span className="entry-date">{item.dates}</span></div><ChevronDown className="expand-icon" size={20}/></summary><div className="experience-body"><h4 className="responsibility-label">Responsibilities & contributions</h4><ul className="resume-bullets">{(item.responsibilities || [item.description]).map(point => <li key={point}>{point}</li>)}</ul>{item.image && <a href={item.image} target="_blank" rel="noreferrer" aria-label={'Open photo: ' + item.organization}><img src={item.image} alt={item.organization + ' programme photo'} loading="lazy"/></a>}</div></details>)}</div></section>)}</div>
-  </section>;
+
+  return (
+    <section id="experience" className="about-section-block" aria-labelledby="experience-heading">
+      <div className="explore-heading">
+        <p className="eyebrow"><span />LEARNING THROUGH DOING</p>
+        <h2 id="experience-heading">Experience.</h2>
+        <p>Professional work and co-curricular involvement, shown separately.</p>
+      </div>
+
+      <Chips
+        values={['All years', ...years]}
+        selected={selected}
+        onChange={setSelected}
+        label="Filter experience by year"
+      />
+
+      <p className="sr-only" aria-live="polite">
+        {selected === 'All years'
+          ? experience.length
+          : experience.filter(item => yearOf(item) === selected).length} experiences shown
+      </p>
+
+      {categories.map(category => {
+        const categoryItems = experience.filter(item => item.type === category.key);
+
+        if (!categoryItems.length) return null;
+
+        return (
+          <section
+            className="experience-category"
+            key={category.key}
+            aria-label={category.title}
+          >
+            <div className="explore-heading">
+              <h3>{category.title}</h3>
+            </div>
+
+            <div className="year-groups">
+              {visibleYears.map(year => {
+                const yearItems = categoryItems.filter(item => yearOf(item) === year);
+
+                if (!yearItems.length) return null;
+
+                return (
+                  <section className="year-group" key={year} aria-label={`${year} experience`}>
+                    <div className="year-marker">
+                      <span>{year}</span>
+                      <small>{yearItems.length} experiences</small>
+                    </div>
+
+                    <div className="year-entries">
+                      {yearItems.map(item => (
+                        <details className="experience-entry" key={item.id}>
+                          <summary>
+                            <div>
+                              <span className="entry-type">{item.type}</span>
+                              <h3>{item.organization}</h3>
+                              <p>{item.title}</p>
+                              <span className="entry-date">{item.dates}</span>
+                            </div>
+                            <ChevronDown className="expand-icon" size={20} />
+                          </summary>
+
+                          <div className="experience-body">
+                            <h4 className="responsibility-label">Responsibilities & contributions</h4>
+                            <ul className="resume-bullets">
+                              {(item.responsibilities || [item.description]).map(point => (
+                                <li key={point}>{point}</li>
+                              ))}
+                            </ul>
+
+                            {item.image && (
+                              <a
+                                href={item.image}
+                                target="_blank"
+                                rel="noreferrer"
+                                aria-label={`Open photo: ${item.organization}`}
+                              >
+                                <img
+                                  src={item.image}
+                                  alt={`${item.organization} programme photo`}
+                                  loading="lazy"
+                                />
+                              </a>
+                            )}
+                          </div>
+                        </details>
+                      ))}
+                    </div>
+                  </section>
+                );
+              })}
+            </div>
+          </section>
+        );
+      })}
+    </section>
+  );
 }
 export function SkillSection() {
   const icons = [Code2, Sparkles, Users];
