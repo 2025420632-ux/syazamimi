@@ -442,7 +442,7 @@ export const profile = {
       "image": import.meta.env.BASE_URL + "images/restored/rmh-1.jpg"
     },
     {
-      "title": "Digital Illustration",
+      "title": "Arcylic Art",
       "image": import.meta.env.BASE_URL + "images/restored/bung-1.jpg"
     },
     {
